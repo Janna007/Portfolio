@@ -1,13 +1,13 @@
 import { motion } from "framer-motion";
 import { useInView } from "framer-motion";
 import { useRef } from "react";
-import { Code2, Rocket, Users, Zap } from "lucide-react";
+import { Code2, Rocket, GraduationCap, Zap } from "lucide-react";
 
 const stats = [
-  { value: "3+", label: "Years Experience", icon: Zap },
-  { value: "50+", label: "Projects Delivered", icon: Rocket },
-  { value: "15+", label: "Happy Clients", icon: Users },
-  { value: "10+", label: "Technologies", icon: Code2 },
+  { value: "1+", label: "Years Experience", icon: Zap },
+  { value: "10+", label: "Projects Delivered", icon: Rocket },
+  { value: "B.Tech", label: "CS Engineering", icon: GraduationCap },
+  { value: "15+", label: "Technologies", icon: Code2 },
 ];
 
 export function AboutSection() {
@@ -32,9 +32,9 @@ export function AboutSection() {
             <span className="gradient-text"> Experiences</span>
           </h2>
           <p className="text-lg text-muted-foreground leading-relaxed">
-            I am a passionate Full Stack Developer specializing in the MERN stack with expertise in building 
-            scalable web and mobile applications. From e-commerce platforms to freelance marketplaces, 
-            I bring ideas to life with clean code and intuitive design.
+            Full Stack Developer with 1+ years of experience building scalable, high-performance web 
+            and mobile applications using MERN Stack, Next.js, and React Native. Skilled in developing 
+            responsive user interfaces, managing state efficiently, and deploying applications to cloud environments.
           </p>
         </motion.div>
 
@@ -70,13 +70,14 @@ export function AboutSection() {
             <div>
               <h3 className="font-heading text-2xl font-bold mb-4">My Journey</h3>
               <p className="text-muted-foreground leading-relaxed mb-4">
-                With a strong foundation in software development and a proactive learning mindset, 
-                I have successfully delivered diverse projects including e-commerce applications, 
-                health platforms, social networking sites, and content management systems.
+                B.Tech graduate from Kerala University (2019-2023) with a passion for building 
+                scalable web applications. Experienced in building e-commerce platforms, freelance 
+                marketplaces, business portals, and mobile apps.
               </p>
               <p className="text-muted-foreground leading-relaxed">
-                I am committed to delivering high-quality, user-centric solutions and actively 
-                seeking opportunities to contribute and grow in dynamic development environments.
+                Strong understanding of clean architecture, performance optimization, CI/CD automation, 
+                version control, and database design. Always eager to learn and grow in dynamic 
+                development environments.
               </p>
             </div>
             <div>
@@ -85,9 +86,9 @@ export function AboutSection() {
                 {[
                   "Expertise in React.js, Next.js, and React Native",
                   "Backend proficiency with Node.js & Express.js",
-                  "Experience with both RESTful and GraphQL APIs",
-                  "Cloud deployment on AWS, DigitalOcean, Vercel",
-                  "Agile methodology & collaborative mindset",
+                  "State management with Redux & Zustand",
+                  "Cloud deployment on Vercel, DigitalOcean",
+                  "Testing with Vitest & Jest",
                 ].map((item, index) => (
                   <li key={index} className="flex items-start gap-3">
                     <span className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0" />

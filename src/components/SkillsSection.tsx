@@ -4,12 +4,12 @@ import { useRef } from "react";
 
 const skillCategories = [
   {
-    title: "Front-End Development",
-    skills: ["React.js", "Next.js", "Redux", "Redux Toolkit", "TypeScript", "JavaScript", "HTML/CSS", "Tailwind CSS", "Material UI", "Bootstrap", "Sass"],
+    title: "Frontend Development",
+    skills: ["JavaScript", "TypeScript", "React.js", "Next.js", "Redux", "Zustand", "React Query", "HTML5", "CSS3", "Tailwind CSS", "Material UI", "Ant Design", "Sass"],
   },
   {
-    title: "Back-End Development",
-    skills: ["Node.js", "Express.js", "REST APIs", "GraphQL", "API Integration"],
+    title: "Backend Development",
+    skills: ["Node.js", "Express.js", "REST APIs", "GraphQL", "WebSockets"],
   },
   {
     title: "Mobile Development",
@@ -17,15 +17,15 @@ const skillCategories = [
   },
   {
     title: "Databases",
-    skills: ["MongoDB", "PostgreSQL", "Mongoose ORM"],
+    skills: ["MongoDB", "PostgreSQL", "TypeORM"],
   },
   {
     title: "Cloud & DevOps",
-    skills: ["AWS", "DigitalOcean", "Vercel", "NGINX", "Apache", "CI/CD", "Jenkins"],
+    skills: ["Vercel", "DigitalOcean", "NGINX", "Apache", "GitHub Actions"],
   },
   {
-    title: "Tools & Methodologies",
-    skills: ["Git", "GitHub", "JIRA", "Zoho", "Scrum", "Jest", "Swagger", "Postman"],
+    title: "Testing & Tools",
+    skills: ["Vitest", "Jest", "Git", "GitHub", "Zoho Projects", "Slack", "Agile/Scrum"],
   },
 ];
 
