@@ -1,33 +1,39 @@
 import { motion } from "framer-motion";
 import { useInView } from "framer-motion";
 import { useRef, useState } from "react";
-import { Mail, Phone, MapPin, Linkedin, Send, CheckCircle } from "lucide-react";
+import { Mail, Phone, MapPin, Linkedin, Send, Github } from "lucide-react";
 import { toast } from "sonner";
 
 const contactInfo = [
   {
     icon: Phone,
     label: "Phone",
-    value: "+91 9544441589",
-    href: "tel:+919544441589",
+    value: "+91 8606045617",
+    href: "tel:+918606045617",
   },
   {
     icon: Mail,
     label: "Email",
-    value: "muhammedriyasp007@gmail.com",
-    href: "mailto:muhammedriyasp007@gmail.com",
+    value: "jannakondeth5@gmail.com",
+    href: "mailto:jannakondeth5@gmail.com",
   },
   {
     icon: MapPin,
     label: "Location",
-    value: "Kerala, India",
+    value: "Bangalore, Karnataka",
     href: "#",
   },
   {
     icon: Linkedin,
     label: "LinkedIn",
-    value: "linkedin.com/in/muhammed-riyas",
-    href: "https://linkedin.com/in/muhammed-riyas",
+    value: "linkedin.com/in/jannakondeth",
+    href: "https://linkedin.com/in/jannakondeth",
+  },
+  {
+    icon: Github,
+    label: "GitHub",
+    value: "github.com/Janna007",
+    href: "https://github.com/Janna007",
   },
 ];
 

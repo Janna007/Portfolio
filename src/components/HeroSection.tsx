@@ -1,8 +1,8 @@
 import { motion } from "framer-motion";
-import { ArrowDown, Mail, Linkedin, MapPin, Phone } from "lucide-react";
+import { ArrowDown, Mail, Linkedin, MapPin, Phone, Github } from "lucide-react";
 import { useEffect, useState } from "react";
 
-const roles = ["Full Stack Developer", "MERN Stack Expert", "React Native Developer"];
+const roles = ["MERN Stack Developer", "Full Stack Developer", "React Native Developer"];
 
 export function HeroSection() {
   const [currentRole, setCurrentRole] = useState(0);
@@ -75,9 +75,9 @@ export function HeroSection() {
             transition={{ duration: 0.6, delay: 0.1 }}
             className="font-heading text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-bold mb-6 tracking-tight"
           >
-            <span className="text-foreground">Muhammed</span>
+            <span className="text-foreground">Janna</span>
             <br />
-            <span className="gradient-text">Riyas</span>
+            <span className="gradient-text">Kondeth</span>
           </motion.h1>
 
           {/* Role with Typing Effect */}
@@ -91,7 +91,7 @@ export function HeroSection() {
               {displayText}
               <span className="inline-block w-0.5 h-6 md:h-8 bg-primary ml-1 animate-pulse" />
             </h2>
-            <p className="text-muted-foreground mt-2 text-lg">3+ Years of Experience</p>
+            <p className="text-muted-foreground mt-2 text-lg">1+ Years of Experience</p>
           </motion.div>
 
           {/* Contact Info */}
@@ -102,10 +102,11 @@ export function HeroSection() {
             className="flex flex-wrap justify-center gap-4 mb-10"
           >
             {[
-              { icon: Phone, text: "+91 9544441589", href: "tel:+919544441589" },
-              { icon: Mail, text: "muhammedriyasp007@gmail.com", href: "mailto:muhammedriyasp007@gmail.com" },
-              { icon: MapPin, text: "Kerala, India", href: "#" },
-              { icon: Linkedin, text: "LinkedIn", href: "https://linkedin.com/in/muhammed-riyas" },
+              { icon: Phone, text: "+91 8606045617", href: "tel:+918606045617" },
+              { icon: Mail, text: "jannakondeth5@gmail.com", href: "mailto:jannakondeth5@gmail.com" },
+              { icon: MapPin, text: "Bangalore, India", href: "#" },
+              { icon: Linkedin, text: "LinkedIn", href: "https://linkedin.com/in/jannakondeth" },
+              { icon: Github, text: "GitHub", href: "https://github.com/Janna007" },
             ].map((item, index) => (
               <motion.a
                 key={index}

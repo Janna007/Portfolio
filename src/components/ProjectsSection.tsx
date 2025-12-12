@@ -1,9 +1,22 @@
 import { motion } from "framer-motion";
 import { useInView } from "framer-motion";
 import { useRef } from "react";
-import { ExternalLink, Code2, ShoppingCart, Users, Trophy, HeartPulse, Newspaper, Settings } from "lucide-react";
+import { ExternalLink, Code2, Brain, ShoppingCart, Users, Trophy, Github } from "lucide-react";
 
 const projects = [
+  {
+    title: "AI-Powered RFP Management System",
+    description: "Full-stack procurement automation platform using Google Gemini AI for natural language processing, achieving 95%+ accuracy in converting text descriptions to structured RFPs.",
+    icon: Brain,
+    tech: ["React.js", "Node.js", "Express", "MongoDB", "Google Gemini AI"],
+    color: "from-violet-500/20 to-purple-500/20",
+    liveDemo: "https://rfp-management-mu.vercel.app/",
+    github: "https://github.com/Janna007/RFP-management-system",
+    highlights: [
+      "Automated email workflows (SMTP/IMAP) reducing manual processing time by 80%",
+      "AI-powered comparison algorithm evaluating vendors across 5 weighted criteria",
+    ],
+  },
   {
     title: "E-Commerce Platform",
     description: "Full-featured e-commerce application with payment gateway integration, user authentication, shopping cart, and order management system.",
@@ -19,32 +32,11 @@ const projects = [
     color: "from-blue-500/20 to-cyan-500/20",
   },
   {
-    title: "Multi-Sport Tournament",
+    title: "Multi-Sport Tournament System",
     description: "Event management system for various sports with team registration, match scheduling, player statistics, and auction functionality.",
     icon: Trophy,
     tech: ["React.js", "Node.js", "MongoDB", "Material UI"],
     color: "from-orange-500/20 to-amber-500/20",
-  },
-  {
-    title: "Health & Fitness Platform",
-    description: "Doctor booking system with appointment scheduling, trainer courses, live sessions, and client tracking features.",
-    icon: HeartPulse,
-    tech: ["React Native", "Express.js", "MongoDB", "Redux"],
-    color: "from-rose-500/20 to-pink-500/20",
-  },
-  {
-    title: "Social Networking Apps",
-    description: "Built matrimony and news reading platforms with scalable architecture for engaging user experiences.",
-    icon: Newspaper,
-    tech: ["Next.js", "Node.js", "PostgreSQL", "Tailwind CSS"],
-    color: "from-violet-500/20 to-purple-500/20",
-  },
-  {
-    title: "Gym Management System",
-    description: "Web application for fitness centers with separate registrations for trainers and clients, course management, and session scheduling.",
-    icon: Settings,
-    tech: ["React.js", "Express.js", "MongoDB", "Bootstrap"],
-    color: "from-indigo-500/20 to-blue-500/20",
   },
 ];
 
@@ -74,7 +66,7 @@ export function ProjectsSection() {
           </p>
         </motion.div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid md:grid-cols-2 gap-6">
           {projects.map((project, index) => (
             <motion.div
               key={project.title}
@@ -95,12 +87,47 @@ export function ProjectsSection() {
                   <h3 className="font-heading text-lg font-semibold text-foreground group-hover:text-primary transition-colors">
                     {project.title}
                   </h3>
-                  <Code2 className="w-5 h-5 text-muted-foreground group-hover:text-primary transition-colors" />
+                  <div className="flex items-center gap-2">
+                    {project.github && (
+                      <a
+                        href={project.github}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="p-2 rounded-lg hover:bg-primary/10 transition-colors"
+                      >
+                        <Github className="w-4 h-4 text-muted-foreground hover:text-primary" />
+                      </a>
+                    )}
+                    {project.liveDemo && (
+                      <a
+                        href={project.liveDemo}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="p-2 rounded-lg hover:bg-primary/10 transition-colors"
+                      >
+                        <ExternalLink className="w-4 h-4 text-muted-foreground hover:text-primary" />
+                      </a>
+                    )}
+                    {!project.github && !project.liveDemo && (
+                      <Code2 className="w-5 h-5 text-muted-foreground group-hover:text-primary transition-colors" />
+                    )}
+                  </div>
                 </div>
                 
-                <p className="text-sm text-muted-foreground mb-4 line-clamp-3">
+                <p className="text-sm text-muted-foreground mb-4">
                   {project.description}
                 </p>
+
+                {project.highlights && (
+                  <ul className="mb-4 space-y-1">
+                    {project.highlights.map((highlight, i) => (
+                      <li key={i} className="text-xs text-muted-foreground flex items-start gap-2">
+                        <span className="w-1 h-1 rounded-full bg-primary mt-1.5 flex-shrink-0" />
+                        {highlight}
+                      </li>
+                    ))}
+                  </ul>
+                )}
                 
                 {/* Tech Stack */}
                 <div className="flex flex-wrap gap-2">

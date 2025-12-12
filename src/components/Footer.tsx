@@ -13,10 +13,10 @@ export function Footer() {
           {/* Logo & Copyright */}
           <div className="flex flex-col items-center md:items-start gap-2">
             <span className="font-heading text-2xl font-bold gradient-text">
-              MR<span className="text-primary">.</span>
+              JK<span className="text-primary">.</span>
             </span>
             <p className="text-sm text-muted-foreground flex items-center gap-1">
-              Made with <Heart className="w-4 h-4 text-primary fill-primary" /> by Muhammed Riyas
+              Made with <Heart className="w-4 h-4 text-primary fill-primary" /> by Janna Kondeth
             </p>
           </div>
 
@@ -40,7 +40,7 @@ export function Footer() {
         </div>
 
         <div className="mt-8 pt-8 border-t border-border/30 text-center text-sm text-muted-foreground">
-          © {new Date().getFullYear()} Muhammed Riyas. All rights reserved.
+          © {new Date().getFullYear()} Janna Kondeth. All rights reserved.
         </div>
       </div>
     </footer>
