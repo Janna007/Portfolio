@@ -137,7 +137,7 @@ export function HeroSection() {
                 e.preventDefault();
                 document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" });
               }}
-              className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-xl bg-primary text-primary-foreground font-medium text-lg hover:opacity-90 transition-all duration-300 glow-effect"
+              className="inline-flex mt-4 items-center justify-center gap-2 px-8 py-4 rounded-xl bg-primary text-primary-foreground font-medium text-lg hover:opacity-90 transition-all duration-300 glow-effect"
               whileHover={{ scale: 1.02, y: -2 }}
               whileTap={{ scale: 0.98 }}
             >
@@ -149,7 +149,7 @@ export function HeroSection() {
                 e.preventDefault();
                 document.getElementById("projects")?.scrollIntoView({ behavior: "smooth" });
               }}
-              className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-xl border border-border bg-secondary/50 backdrop-blur-sm text-foreground font-medium text-lg hover:bg-secondary hover:border-primary/30 transition-all duration-300"
+              className="inline-flex mt-4 items-center justify-center gap-2 px-8 py-4 rounded-xl border border-border bg-secondary/50 backdrop-blur-sm text-foreground font-medium text-lg hover:bg-secondary hover:border-primary/30 transition-all duration-300"
               whileHover={{ scale: 1.02, y: -2 }}
               whileTap={{ scale: 0.98 }}
             >
