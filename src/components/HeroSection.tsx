@@ -41,7 +41,7 @@ export function HeroSection() {
   return (
     <section
       id="home"
-      className="relative min-h-screen flex items-center justify-center overflow-hidden"
+      className="relative min-h-screen flex items-center justify-center overflow-hidden mt-20 sm:mt-0"
     >
       {/* Background Elements */}
       <div className="absolute inset-0 overflow-hidden">
